@@ -1,5 +1,8 @@
 # SymEigen
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 ## Introduction
 
 This is a simple Sympy extension to generate Eigen C++ code from the given expression. 
@@ -182,3 +185,6 @@ The `R` is the same, but the input is different. You can use the `VecF` or `F` a
 - Always vectorize the Matrix to a Vector, then use the `VecDiff` function to calculate the derivative. The `SymEigen` will do the rest for you.
 - The default [Vectorization](https://en.wikipedia.org/wiki/Vectorization_(mathematics)) is column-wise.
 
+## License
+
+Licensed under the [MIT + NO CLAUDE License (`MITNC-1.0`)](./LICENSE).
